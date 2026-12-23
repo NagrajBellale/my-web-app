@@ -6,6 +6,7 @@
 <body style="background-color:#0f172a; color:white; text-align:center; font-family:Arial;">
 
     <h1 style="color:#22c55e; font-size:45px;">
+    new maven class
         
     </h1>
 
